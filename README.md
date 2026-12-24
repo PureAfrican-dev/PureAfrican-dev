@@ -6,7 +6,7 @@ I work in IT infrastructure and have over 10 years of IT experience, including a
 
 Much of what I know has come from hands-on experience and self-directed study. I like getting to the root of a problem, understanding how a system works, and testing changes before rolling them out.
 
-[LinkedIn](https://www.linkedin.com/in/alberttimpo/) · Chicago, IL
+[LinkedIn](https://www.linkedin.com/in/alberttimpo/) · [Professional portfolio](https://albert-timpo-infrastructure-portfolio.celestialbug9.chatgpt.site) · Chicago, IL
 
 ## Projects from my infrastructure work
 
