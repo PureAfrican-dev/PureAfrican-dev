@@ -1,16 +1,49 @@
-## Hi there 👋
+# Albert D. Timpo
 
-<!--
-**PureAfrican-dev/PureAfrican-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Cloud & Infrastructure Administrator | Microsoft Certified: Azure Administrator Associate | Hybrid Identity & Security**
 
-Here are some ideas to get you started:
+I am an IT infrastructure professional with over 10 years of experience in IT, including approximately seven years working with cloud administration. My background is rooted in hands-on systems administration, troubleshooting, infrastructure modernization, and securing hybrid Microsoft environments.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Much of my technical growth has been self-directed. I enjoy understanding how systems work, identifying the underlying cause of complex issues, and turning that knowledge into practical, reliable solutions.
+
+[Connect with me on LinkedIn](https://www.linkedin.com/in/alberttimpo/)
+
+## Technical expertise
+
+| Domain | Technologies and experience |
+| :--- | :--- |
+| Cloud infrastructure | Microsoft Azure, Azure VMs, networking, Azure Backup |
+| Identity & access | Microsoft Entra ID, Active Directory, Cloud Sync, MFA, Conditional Access, SSPR |
+| Microsoft 365 | Exchange Online, SharePoint Online, Teams, OneDrive, Defender for Office 365 |
+| Systems & networking | Windows Server, DNS, DHCP, Hyper-V, VMware vSphere, network troubleshooting |
+| Security & resilience | Phishing protection, TLS hardening, identity governance, Veeam, Synology |
+| Automation & development | PowerShell, Microsoft Graph, Git, GitHub, TypeScript, Azure Functions |
+
+## Selected infrastructure projects
+
+- **Hybrid identity modernization:** Migrated from a legacy directory synchronization configuration to Microsoft Entra Cloud Sync and validated password writeback to support a more resilient hybrid identity environment.
+- **Email security improvement:** Designed and deployed layered phishing and impersonation protections using Microsoft Defender for Office 365, with pilot testing, policy validation, and monitoring.
+- **Infrastructure recovery and modernization:** Supported business-critical data recovery following a file server failure and transitioned departmental collaboration and user files to SharePoint Online and OneDrive.
+- **Security hardening:** Modernized legacy TLS configurations and assessed authentication protocols, balancing security improvements with service continuity and compatibility.
+
+## Featured personal project — SikaShield
+
+**Your Identity. Your Security. Your Control.**
+
+SikaShield is an independent, in-development personal cybersecurity platform designed to help individuals understand and improve their digital security posture. It combines guided security assessments and personalized protection recommendations with a focus on practical identity security.
+
+My work on the prototype includes modular frontend development with TypeScript and Vite, a server-side Azure Functions assessment backend, automated validation and testing, and GitHub-based development workflows. It is an opportunity to apply my infrastructure and security experience while expanding my full-stack and cloud architecture skills.
+
+*Status: active development; the working source repository remains private.*
+
+## Certifications & continuous learning
+
+- Microsoft Certified: Azure Administrator Associate (AZ-104)
+- Microsoft Certified: Azure Fundamentals (AZ-900)
+- Microsoft Certified: Security, Compliance, and Identity Fundamentals (SC-900)
+- CompTIA Network+ and Cisco CCENT (previously earned)
+- Current learning focus: Azure architecture, secure cloud application design, and infrastructure automation.
+
+---
+
+Based in the Chicago area. This public portfolio uses sanitized project summaries to protect confidential enterprise information.
