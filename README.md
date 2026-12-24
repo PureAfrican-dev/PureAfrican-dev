@@ -1,4 +1,4 @@
-# Albert D. Timpo
+# Albert D.K Timpo
 
 **Azure & Microsoft 365 Administrator | AZ-104**
 
