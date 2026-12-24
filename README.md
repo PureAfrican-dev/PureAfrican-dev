@@ -42,7 +42,10 @@ The public demo is a simplified, standalone illustration. The working prototype 
 
 ## Certifications
 
-- Microsoft Certified: Azure Administrator Associate (AZ-104)
-- Also earned AZ-900, SC-900, CompTIA Network+ and Cisco CCENT earlier in my career.
+- [Microsoft Certified: Azure Administrator Associate (AZ-104)](https://learn.microsoft.com/api/credentials/share/en-us/PureAfrican/920F9AF50624DDC?sharingId=497B0812ED6645CA)
+- [Microsoft Certified: Security, Compliance, and Identity Fundamentals (SC-900)](https://learn.microsoft.com/api/credentials/share/en-us/PureAfrican/649FDE8901E70F59?sharingId=497B0812ED6645CA)
+- [Microsoft Certified: Azure Fundamentals (AZ-900)](https://learn.microsoft.com/api/credentials/share/en-us/PureAfrican/4DE9D8FB8BFC8CF4?sharingId=497B0812ED6645CA)
+- [Microsoft 365 Certified: Fundamentals (MS-900)](https://learn.microsoft.com/api/credentials/share/en-us/PureAfrican/9926752B95A5757E?sharingId=497B0812ED6645CA)
+- Previously earned CompTIA Network+ and Cisco CCENT.
 
 The case studies omit organization names, internal systems and sensitive data.
