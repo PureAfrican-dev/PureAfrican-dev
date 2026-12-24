@@ -10,11 +10,11 @@ Much of my technical growth has been self-directed. I enjoy understanding how sy
 
 ## Featured portfolio
 
-- **[Azure Infrastructure Labs](https://github.com/PureAfrican-dev/Azure-Infrastructure-Labs)** — Bicep infrastructure-as-code labs for segmented networking, secure storage, managed identity, container-scoped RBAC and offline CI validation.
+- **[Azure Infrastructure Labs](https://github.com/PureAfrican-dev/Azure-Infrastructure-Labs)** — Five Bicep labs covering segmented networks, secure storage and RBAC, monitoring/KQL, backup and recovery, and staged Azure Policy governance—with [passing offline CI](https://github.com/PureAfrican-dev/Azure-Infrastructure-Labs/actions/runs/51501363144).
 - **[PowerShell Automation](https://github.com/PureAfrican-dev/PowerShell-Automation)** — read-only account review script with synthetic test cases and operational safeguards.
 - **[Microsoft 365 Security](https://github.com/PureAfrican-dev/Microsoft-365-Security)** — phased Defender email protection rollout and validation approach.
 - **[Infrastructure Case Studies](https://github.com/PureAfrican-dev/Infrastructure-Case-Studies)** — hybrid identity modernization, recovery and cloud migration, protocol hardening, and lifecycle review.
-- **[SikaShield Showcase](https://github.com/PureAfrican-dev/SikaShield-Showcase)** — independent personal cybersecurity product vision, architecture and development roadmap.
+- **[SikaShield Showcase](https://github.com/PureAfrican-dev/SikaShield-Showcase)** — independent personal cybersecurity product vision, architecture, development roadmap and a standalone interactive concept demo (private application source remains private).
 
 The code labs use fictional environments; their [Bicep CI](https://github.com/PureAfrican-dev/Azure-Infrastructure-Labs/actions/workflows/validate.yml) and [PowerShell CI](https://github.com/PureAfrican-dev/PowerShell-Automation/actions/workflows/validate.yml) provide reproducible validation results. Azure labs have not been deployed. Enterprise case studies are sanitized.
 
@@ -28,6 +28,7 @@ The code labs use fictional environments; their [Bicep CI](https://github.com/Pu
 | Systems & networking | Windows Server, DNS, DHCP, Hyper-V, VMware vSphere, network troubleshooting |
 | Security & resilience | Phishing protection, TLS hardening, identity governance, Veeam, Synology |
 | Automation & development | PowerShell, Microsoft Graph, Git, GitHub, TypeScript, Azure Functions |
+| Portfolio lab focus | Bicep, GitHub Actions, Azure Monitor, Log Analytics/KQL, Azure Backup, Azure Policy |
 
 ## Selected infrastructure projects
 
