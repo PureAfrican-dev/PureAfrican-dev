@@ -8,6 +8,16 @@ Much of my technical growth has been self-directed. I enjoy understanding how sy
 
 [Connect with me on LinkedIn](https://www.linkedin.com/in/alberttimpo/)
 
+## Featured portfolio
+
+- **[Azure Infrastructure Labs](https://github.com/PureAfrican-dev/Azure-Infrastructure-Labs)** — Bicep infrastructure-as-code lab, subnet architecture, network security and pre-deployment validation.
+- **[PowerShell Automation](https://github.com/PureAfrican-dev/PowerShell-Automation)** — read-only account review script with synthetic test cases and operational safeguards.
+- **[Microsoft 365 Security](https://github.com/PureAfrican-dev/Microsoft-365-Security)** — phased Defender email protection rollout and validation approach.
+- **[Infrastructure Case Studies](https://github.com/PureAfrican-dev/Infrastructure-Case-Studies)** — hybrid identity modernization, recovery and cloud migration, protocol hardening, and lifecycle review.
+- **[SikaShield Showcase](https://github.com/PureAfrican-dev/SikaShield-Showcase)** — independent personal cybersecurity product vision, architecture and development roadmap.
+
+The code labs use fictional environments and are marked with their validation status; enterprise case studies are sanitized.
+
 ## Technical expertise
 
 | Domain | Technologies and experience |
@@ -26,7 +36,7 @@ Much of my technical growth has been self-directed. I enjoy understanding how sy
 - **Infrastructure recovery and modernization:** Supported business-critical data recovery following a file server failure and transitioned departmental collaboration and user files to SharePoint Online and OneDrive.
 - **Security hardening:** Modernized legacy TLS configurations and assessed authentication protocols, balancing security improvements with service continuity and compatibility.
 
-## Featured personal project — SikaShield
+## Featured personal project — [SikaShield](https://github.com/PureAfrican-dev/SikaShield-Showcase)
 
 **Your Identity. Your Security. Your Control.**
 
