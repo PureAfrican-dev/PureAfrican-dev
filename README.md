@@ -1,60 +1,48 @@
 # Albert D. Timpo
 
-**Cloud & Infrastructure Administrator | Microsoft Certified: Azure Administrator Associate | Hybrid Identity & Security**
+**Azure & Microsoft 365 Administrator | AZ-104**
 
-I am an IT infrastructure professional with over 10 years of experience in IT, including approximately seven years working with cloud administration. My background is rooted in hands-on systems administration, troubleshooting, infrastructure modernization, and securing hybrid Microsoft environments.
+I work in IT infrastructure and have over 10 years of IT experience, including about seven years in cloud administration. My day-to-day work involves supporting hybrid Microsoft environments, troubleshooting systems, and improving security and reliability.
 
-Much of my technical growth has been self-directed. I enjoy understanding how systems work, identifying the underlying cause of complex issues, and turning that knowledge into practical, reliable solutions.
+Much of what I know has come from hands-on experience and self-directed study. I like getting to the root of a problem, understanding how a system works, and testing changes before rolling them out.
 
-[Connect with me on LinkedIn](https://www.linkedin.com/in/alberttimpo/)
+[LinkedIn](https://www.linkedin.com/in/alberttimpo/) · Chicago, IL
 
-## Featured portfolio
+## Projects from my infrastructure work
 
-- **[Azure Infrastructure Labs](https://github.com/PureAfrican-dev/Azure-Infrastructure-Labs)** — Five Bicep labs covering segmented networks, secure storage and RBAC, monitoring/KQL, backup and recovery, and staged Azure Policy governance—with [passing offline CI](https://github.com/PureAfrican-dev/Azure-Infrastructure-Labs/actions/runs/51501363144).
-- **[PowerShell Automation](https://github.com/PureAfrican-dev/PowerShell-Automation)** — read-only account review script with synthetic test cases and operational safeguards.
-- **[Microsoft 365 Security](https://github.com/PureAfrican-dev/Microsoft-365-Security)** — phased Defender email protection rollout and validation approach.
-- **[Infrastructure Case Studies](https://github.com/PureAfrican-dev/Infrastructure-Case-Studies)** — hybrid identity modernization, recovery and cloud migration, protocol hardening, and lifecycle review.
-- **[SikaShield Showcase](https://github.com/PureAfrican-dev/SikaShield-Showcase)** — independent personal cybersecurity product vision, architecture, development roadmap and a [live interactive concept demo](https://pureafrican-dev.github.io/SikaShield-Showcase/) (private application source remains private).
+- Migrated legacy directory synchronization to Microsoft Entra Cloud Sync with redundant agents and tested password writeback to Active Directory.
+- Piloted Microsoft Defender for Office 365 phishing and impersonation protections before moving to Standard and Strict preset policies.
+- Recovered departmental files from backup after a file server failure and helped migrate shared files to SharePoint and user files to OneDrive.
+- Hardened TLS and HTTPS on applicable servers and devices, investigated legacy Kerberos authentication, and reviewed inactive accounts and licensing.
+- Investigated an Exchange mailbox recovery issue, corrected its attribute source of authority, and verified the restored mail.
 
-The code labs use fictional environments; their [Bicep CI](https://github.com/PureAfrican-dev/Azure-Infrastructure-Labs/actions/workflows/validate.yml) and [PowerShell CI](https://github.com/PureAfrican-dev/PowerShell-Automation/actions/workflows/validate.yml) provide reproducible validation results. Azure labs have not been deployed. Enterprise case studies are sanitized.
+[Infrastructure case studies](https://github.com/PureAfrican-dev/Infrastructure-Case-Studies) · [Microsoft 365 security notes](https://github.com/PureAfrican-dev/Microsoft-365-Security)
 
-## Technical expertise
+## Practice labs
 
-| Domain | Technologies and experience |
-| :--- | :--- |
-| Cloud infrastructure | Microsoft Azure, Azure VMs, networking, Azure Backup |
-| Identity & access | Microsoft Entra ID, Active Directory, Cloud Sync, MFA, Conditional Access, SSPR |
-| Microsoft 365 | Exchange Online, SharePoint Online, Teams, OneDrive, Defender for Office 365 |
-| Systems & networking | Windows Server, DNS, DHCP, Hyper-V, VMware vSphere, network troubleshooting |
-| Security & resilience | Phishing protection, TLS hardening, identity governance, Veeam, Synology |
-| Automation & development | PowerShell, Microsoft Graph, Git, GitHub, TypeScript, Azure Functions |
-| Portfolio lab focus | Bicep, GitHub Actions, Azure Monitor, Log Analytics/KQL, Azure Backup, Azure Policy |
+- [Azure Infrastructure Labs](https://github.com/PureAfrican-dev/Azure-Infrastructure-Labs) — Bicep examples for networking, storage and RBAC, monitoring, backup, and governance. [Offline CI results](https://github.com/PureAfrican-dev/Azure-Infrastructure-Labs/actions/runs/51501363144).
+- [PowerShell Automation](https://github.com/PureAfrican-dev/PowerShell-Automation) — An offline account review example inspired by directory audits. [Windows and Linux test results](https://github.com/PureAfrican-dev/PowerShell-Automation/actions/runs/51499291852).
 
-## Selected infrastructure projects
+These AI-assisted learning examples use fictional environments and synthetic data. They are not employer scripts or production deployments; the Azure templates have only been validated offline.
 
-- **Hybrid identity modernization:** Migrated from a legacy directory synchronization configuration to Microsoft Entra Cloud Sync and validated password writeback to support a more resilient hybrid identity environment.
-- **Email security improvement:** Designed and deployed layered phishing and impersonation protections using Microsoft Defender for Office 365, with pilot testing, policy validation, and monitoring.
-- **Infrastructure recovery and modernization:** Supported business-critical data recovery following a file server failure and transitioned departmental collaboration and user files to SharePoint Online and OneDrive.
-- **Security hardening:** Modernized legacy TLS configurations and assessed authentication protocols, balancing security improvements with service continuity and compatibility.
+## Currently building: SikaShield
 
-## Featured personal project — [SikaShield](https://github.com/PureAfrican-dev/SikaShield-Showcase)
+Outside of work, I'm developing SikaShield, a personal cybersecurity guidance platform. I want to help individuals understand which steps they can take to better protect their online identity. My background is in infrastructure rather than software development, so this project is also helping me learn frontend development with TypeScript, Azure Functions, testing, and the GitHub development workflow.
 
-**Your Identity. Your Security. Your Control.**
+[Project overview](https://github.com/PureAfrican-dev/SikaShield-Showcase) · [Try the public concept demo](https://pureafrican-dev.github.io/SikaShield-Showcase/)
 
-SikaShield is an independent, in-development personal cybersecurity platform designed to help individuals understand and improve their digital security posture. It combines guided security assessments and personalized protection recommendations with a focus on practical identity security.
+The public demo is a simplified, standalone illustration. The working prototype remains private.
 
-My work on the prototype includes modular frontend development with TypeScript and Vite, a server-side Azure Functions assessment backend, automated validation and testing, and GitHub-based development workflows. It is an opportunity to apply my infrastructure and security experience while expanding my full-stack and cloud architecture skills.
+## Technologies I work with
 
-*Status: active development; the working source repository remains private.*
+- Microsoft Azure, Entra ID, Active Directory, Microsoft 365 and Windows Server
+- Exchange Online, SharePoint, OneDrive, DNS/DHCP and networking
+- Hyper-V, VMware vSphere, Veeam, Synology and Azure Backup
+- PowerShell and Microsoft Graph
 
-## Certifications & continuous learning
+## Certifications
 
 - Microsoft Certified: Azure Administrator Associate (AZ-104)
-- Microsoft Certified: Azure Fundamentals (AZ-900)
-- Microsoft Certified: Security, Compliance, and Identity Fundamentals (SC-900)
-- CompTIA Network+ and Cisco CCENT (previously earned)
-- Current learning focus: Azure architecture, secure cloud application design, and infrastructure automation.
+- Also earned AZ-900, SC-900, CompTIA Network+ and Cisco CCENT earlier in my career.
 
----
-
-Based in the Chicago area. This public portfolio uses sanitized project summaries to protect confidential enterprise information.
+The case studies omit organization names, internal systems and sensitive data.
