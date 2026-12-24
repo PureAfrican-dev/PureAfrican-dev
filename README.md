@@ -14,7 +14,7 @@ Much of my technical growth has been self-directed. I enjoy understanding how sy
 - **[PowerShell Automation](https://github.com/PureAfrican-dev/PowerShell-Automation)** — read-only account review script with synthetic test cases and operational safeguards.
 - **[Microsoft 365 Security](https://github.com/PureAfrican-dev/Microsoft-365-Security)** — phased Defender email protection rollout and validation approach.
 - **[Infrastructure Case Studies](https://github.com/PureAfrican-dev/Infrastructure-Case-Studies)** — hybrid identity modernization, recovery and cloud migration, protocol hardening, and lifecycle review.
-- **[SikaShield Showcase](https://github.com/PureAfrican-dev/SikaShield-Showcase)** — independent personal cybersecurity product vision, architecture, development roadmap and a standalone interactive concept demo (private application source remains private).
+- **[SikaShield Showcase](https://github.com/PureAfrican-dev/SikaShield-Showcase)** — independent personal cybersecurity product vision, architecture, development roadmap and a [live interactive concept demo](https://pureafrican-dev.github.io/SikaShield-Showcase/) (private application source remains private).
 
 The code labs use fictional environments; their [Bicep CI](https://github.com/PureAfrican-dev/Azure-Infrastructure-Labs/actions/workflows/validate.yml) and [PowerShell CI](https://github.com/PureAfrican-dev/PowerShell-Automation/actions/workflows/validate.yml) provide reproducible validation results. Azure labs have not been deployed. Enterprise case studies are sanitized.
 
